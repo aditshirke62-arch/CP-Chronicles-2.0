@@ -6,7 +6,7 @@ Add your details below in the exact format shown in the example comment before o
 January Phase Contributors
 
 | Name | GitHub ID | College Name |
-|Adit Shirke | aditshirke62-arch | Thakur College of Engineering and Technology  |
+| Adit Shirke | aditshirke62-arch | Thakur College of Engineering and Technology  |
 | Nali Pravallika | nalipravallika652-byte | Anil Neerukonda Institute of Technology and Sciences |
 | Sameer Pinjari | samalpha4 | IIIT Allahabad |
 | Krish| KRISHH-33| IIIT Allahbad |
